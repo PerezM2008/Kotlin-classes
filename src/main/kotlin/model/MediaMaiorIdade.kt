@@ -13,5 +13,4 @@ fun main() {
         val resultadoMedia = somaMaioresIdades / quantidadeMaiores
 
     println(resultadoMedia)
-
 }
